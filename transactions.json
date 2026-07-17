@@ -1,0 +1,45 @@
+{
+  "baseCurrency": "USD",
+  "transactions": [
+    {
+      "group": "Brokerage",
+      "currency": "USD",
+      "transactions": [
+        { "symbol": "AAPL", "source": "yahoo", "type": "buy", "quantity": 15, "price": 150.25, "date": "2023-02-10", "label": "Apple" },
+        { "symbol": "VOO", "source": "yahoo", "type": "buy", "quantity": 8, "price": 375.4, "date": "2023-06-01", "label": "Vanguard S&P 500" },
+        { "symbol": "NVDA", "source": "yahoo", "type": "buy", "quantity": 10, "price": 42.9, "date": "2023-09-14", "label": "NVIDIA" },
+        { "symbol": "BTC-USD", "source": "yahoo", "type": "buy", "quantity": 0.25, "price": 29500, "date": "2024-01-05", "label": "Bitcoin" }
+      ]
+    },
+    {
+      "group": "Retirement",
+      "currency": "USD",
+      "transactions": [
+        {
+          "symbol": "VTI",
+          "source": "yahoo",
+          "type": "buy",
+          "subgroup": "Roth IRA",
+          "label": "Total Market",
+          "recurring": { "amount": 500, "every": "month", "start": "2023-01-01" },
+          "quantity": 0,
+          "price": 0,
+          "date": "2023-01-01"
+        }
+      ]
+    },
+    {
+      "group": "Metals",
+      "currency": "USD",
+      "transactions": [
+        { "symbol": "gold", "source": "commodities", "type": "buy", "quantity": 2, "price": 1950, "date": "2023-04-20", "label": "Gold (oz)" }
+      ]
+    },
+    {
+      "group": "Cash",
+      "transactions": [
+        { "symbol": "cash", "source": "cash", "type": "buy", "quantity": 1, "price": 12000, "date": "2024-01-01", "currency": "USD", "label": "Checking" }
+      ]
+    }
+  ]
+}
